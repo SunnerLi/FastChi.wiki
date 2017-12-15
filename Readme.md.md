@@ -28,7 +28,7 @@ $ python transform_video.py --mode inception   # Adopt our revision
 
 Notice
 ---
-1. You should unsure the mode between stylized and transform is the same, or the graph cannot be loaded correctly    
+1. You should ensure the mode between stylized and transform is the same, or the graph cannot be loaded correctly    
 2. The default scale of inception revision is 2. If you want to change the scale, you should revise `shrink_scale` variable which is in `./lib/autoencoder.py` directly     
 3. To avoid using too much argument during using our code, only 1 parameter can be assigned in the command line interface. If you want to change if you want to use multi-thread or not, you should revise `adopt_multiprocess` variable which is in `./config.py` directly.    
 
