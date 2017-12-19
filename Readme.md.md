@@ -1,4 +1,4 @@
-# FastChi – The Simple Acceleration Version of Fast Style Transfer toward Chi-chi Video
+## FastChi – The Simple Acceleration Version of Fast Style Transfer toward Chi-chi Video
 
 [![Packagist](https://img.shields.io/badge/Tensorflow-1.3.0-yellow.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-3.5.2-blue.svg)]()
