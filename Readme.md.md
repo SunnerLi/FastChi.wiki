@@ -7,7 +7,7 @@
 
 Abstraction
 ---
-By style transfer mechanism, the style of another image can be illustrated toward another target picture. However, the speed of the computation is a tough problem. In this article, we purposed an accelerating version to enhance this disadvantage. We use pure CNN based method which contains render network and feature extractor network to transfer the chi-chi （柴柴） video.  The size of render network is reduced and the graphic process unit (GPU) is used to accelerate the computation. We also use multi-thread to speed up the process of image reading. By this improvement, the speed of reading can be accelerated up to about 15 times, the speed of tensorflow computation can speed up to around 1.7 times, and the speed of transformation can be accelerated up to 1.86 times.
+By style transfer mechanism, the style of another image can be illustrated toward another target picture. However, the speed of the computation is a tough problem. In this article, we purposed an accelerating version to enhance this disadvantage. We use pure CNN based method which contains render network and feature extractor network to transfer the chi-chi （柴柴） video.  The size of render network is reduced and the graphic process unit (GPU) is used to accelerate the computation. We also use multi-thread to speed up the process of image reading. By this improvement, the speed of reading can be accelerated up to about **15** times, the speed of tensorflow computation can speed up to around **1.7** times, and the speed of transformation can be accelerated up to **1.86** times.
 
 Usage
 ---
