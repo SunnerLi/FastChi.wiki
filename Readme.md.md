@@ -36,7 +36,7 @@ Notice
 
 Environment
 ---
-All experiments are testing under Ubuntu 16.04. The corresponding hardware is the server which have multiple GeForce GTX 1080 graphic processing units.    
+All experiments are testing under Ubuntu 16.04. The corresponding hardware is the server which have multiple GeForce **GTX 1080 Ti** graphic processing units.    
 
 Participate
 ---
