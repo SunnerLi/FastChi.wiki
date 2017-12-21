@@ -34,6 +34,10 @@ Notice
 2. The default scale of inception revision is 2. If you want to change the scale, you should revise `shrink_scale` variable which is in `./lib/autoencoder.py` directly     
 3. To avoid using too much argument during using our code, only 1 parameter can be assigned in the command line interface. If you want to change if you want to use multi-thread (also multi-GPU mechanism) or not, you should revise `adopt_multiprocess` variable which is in `./config.py` directly.    
 
+Environment
+---
+All experiments are testing under Ubuntu 16.04. The corresponding hardware is the server which have multiple GeForce GTX 1080 graphic processing units.    
+
 Participate
 ---
 [YenLiu](https://github.com/YenLiu1020)    
